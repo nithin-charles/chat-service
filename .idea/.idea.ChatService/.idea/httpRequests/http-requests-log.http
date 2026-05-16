@@ -1,0 +1,9 @@
+GET http://localhost:5190/weatherforecast/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2025.3.0.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-05-14T232215.200.json
+
+###
+

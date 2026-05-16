@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-05-15",
+    "temperatureC": 2,
+    "summary": "Warm",
+    "temperatureF": 35
+  },
+  {
+    "date": "2026-05-16",
+    "temperatureC": 12,
+    "summary": "Sweltering",
+    "temperatureF": 53
+  },
+  {
+    "date": "2026-05-17",
+    "temperatureC": -5,
+    "summary": "Bracing",
+    "temperatureF": 24
+  },
+  {
+    "date": "2026-05-18",
+    "temperatureC": -5,
+    "summary": "Hot",
+    "temperatureF": 24
+  },
+  {
+    "date": "2026-05-19",
+    "temperatureC": 25,
+    "summary": "Freezing",
+    "temperatureF": 76
+  }
+]

@@ -1,0 +1,7 @@
+﻿services:
+  chatservice:
+    image: chatservice
+    build:
+      context: .
+      dockerfile: ChatService/Dockerfile
+
