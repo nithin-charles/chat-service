@@ -10,18 +10,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ebb3d386-2a83-49c3-b4a2-f3aba1d9334f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.ChatService/.idea/indexLayout.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.ChatService/.idea/projectSettingsUpdater.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.ChatService/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ChatService.slnx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ChatService/ChatService.csproj" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ChatService/ChatService.http" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ChatService/Program.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ChatService/Properties/launchSettings.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ChatService/appsettings.Development.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ChatService/appsettings.json" afterDir="false" />
+    <list default="true" id="ebb3d386-2a83-49c3-b4a2-f3aba1d9334f" name="Changes" comment="initial commit">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.ChatService/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ChatService/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,6 +28,7 @@
   <component name="KubernetesApiProvider">{
   &quot;isMigrated&quot;: true
 }</component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -225,13 +216,14 @@
       <updated>1778780996747</updated>
       <workItem from="1778780998422" duration="773000" />
       <workItem from="1778945678502" duration="98000" />
-      <workItem from="1778947979968" duration="3624000" />
+      <workItem from="1778947979968" duration="4500000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
