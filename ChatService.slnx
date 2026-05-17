@@ -2,5 +2,7 @@
   <Folder Name="/Solution Items/">
     <File Path="compose.yaml" />
   </Folder>
+  <Project Path="ChatService.AppHost/ChatService.AppHost.csproj" />
+  <Project Path="ChatService.ServiceDefaults/ChatService.ServiceDefaults.csproj" />
   <Project Path="ChatService/ChatService.csproj" />
 </Solution>
