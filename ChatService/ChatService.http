@@ -4,3 +4,13 @@ GET {{ChatService_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+POST {{ChatService_HostAddress}}/api/messages
+Content-Type: application/json
+
+{
+  "content": "Hello RabbitMQ!",
+  "sender": "Gemini"
+}
+
+###

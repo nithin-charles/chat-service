@@ -1,8 +1,10 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path="compose.yaml" />
+    <File Path="README.md" />
   </Folder>
   <Project Path="ChatService.AppHost/ChatService.AppHost.csproj" />
   <Project Path="ChatService.ServiceDefaults/ChatService.ServiceDefaults.csproj" />
   <Project Path="ChatService/ChatService.csproj" />
+  <Project Path="ChatService.Worker/ChatService.Worker.csproj" />
 </Solution>
